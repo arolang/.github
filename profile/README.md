@@ -42,6 +42,7 @@ aro run ./MyApp
 
 ## Links
 
-- [Documentation](https://arolang.github.io/aro/)
-- [GitHub Repository](https://github.com/arolang/aro)
+- [Website](https://arolang.github.io/aro/)
+- [Documentation](https://github.com/arolang/aro/wiki)
+- [Repository](https://github.com/arolang/aro)
 - [Getting Started Guide](https://arolang.github.io/aro/getting-started.html)
